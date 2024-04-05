@@ -26,3 +26,6 @@ Allows the user to choose a custom cron frequency, and custom install directory.
 
 ### Update
 - Runs git pull and updates the repo if the install directory is in the home directory
+
+## Note
+By default, Moonlight runs on port `8080` but can be changed in the 'index.js' file. Please remember you still have to add the Caddy config in (by default on Ubuntu), `/etc/caddy/`. If you need assistance on how to refer how to do this please refer to our docs. 
