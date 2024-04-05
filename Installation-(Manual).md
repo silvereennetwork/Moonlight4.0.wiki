@@ -1,0 +1,1 @@
+To manually install Moonlight, clone the repo to your server, then `npm install`, then `npm start`. By default the port is on `8080` but can be changed in index.js. You will need to manually install git, caddy or nginx, Node.js, npm, etc.
