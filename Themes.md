@@ -25,7 +25,7 @@ The **secondary-color** is the second color you may see for some other UI such a
 
 The **third-color** is usually the text that will only appear on the right side of the Moonlight 4.0 text on the home page and some very, very few other areas in the UI such as the scroll bar. Usually you want this to be a darker shade of your base color (for example **#000980**)
 
-The **text-color** as it states, is, for text. All text on Moonlight will be set to the text color property. Usually for lighter themes you want to make the text darker and for darker themes you want to make the text lighter. In my case, its a dark theme so lets go with white (**#1a1a1a**)
+The **text-color** as it states, is, for text. All text on Moonlight will be set to the text color property. Usually for lighter themes you want to make the text darker and for darker themes you want to make the text lighter. In my case, its a dark theme so lets go with white (**#FFFFFF**)
 
 The **background** can be set to either a color or image. If your using a image you must format it such as `url(silvereen.net/image.jpg)`, just replace the `silvereen.net/image.jpg` with your image. Usually you want the background to contrast well with every other property so do alot of testing!
 
@@ -46,6 +46,8 @@ You can use any type of color method such as the following:
 **`rgba(0,0,0,0`**
 
 **`#000000`**
+
+**`blue`**
 
 # Bla bla bla more info
 Please keep in mind that themes are still a work in progress and will still be worked on after the release of 4.0. Expect bugs and errors!
